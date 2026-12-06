@@ -1,17 +1,17 @@
 class Wekakube < Formula
   desc "CLI tool for managing Weka Kubernetes resources"
   homepage "https://github.com/weka/wekakube"
-  version "1.21.3"
+  version "1.21.4"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://weka.github.io/wekakube/releases/wekakube_1.21.3_darwin_arm64.tar.gz"
-      sha256 "f8dd7085376d396f811e76ab577e3247c85f2b773a064e9d8ecbcb6db2f212b1"
+      url "https://weka.github.io/wekakube/releases/wekakube_1.21.4_darwin_arm64.tar.gz"
+      sha256 "4c0cc04646f346cef3a27079d56c7946dcf30500e8c7e4bba19d907022d18d10"
     end
     on_intel do
-      url "https://weka.github.io/wekakube/releases/wekakube_1.21.3_darwin_amd64.tar.gz"
-      sha256 "6c5710f34f3df4be8c8f7f2e906438b1b9bdc85e209896f224b62255631b676e"
+      url "https://weka.github.io/wekakube/releases/wekakube_1.21.4_darwin_amd64.tar.gz"
+      sha256 "783eebb1db55d8ee1e838489fd6c15f8a8157fb4ccea51175f363c5abb69ad3c"
     end
   end
 
